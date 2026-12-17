@@ -1,7 +1,7 @@
 # typed-env
 
 [![npm version](https://img.shields.io/npm/v/typed-env.svg?maxAge=3600)](https://npmjs.com/package/typed-env)
-[![monthly downloads](https://img.shields.io/npm/dm/typed-env.svg?maxAge=3600)](https://npmjs.com/package/typed-env)
+[![weekly downloads](https://img.shields.io/npm/dw/typed-env.svg?maxAge=3600)](https://npmjs.com/package/typed-env)
 
 A typed environment variable parser with support for choices, custom parsers, and more.
 

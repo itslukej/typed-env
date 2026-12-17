@@ -79,7 +79,7 @@ interface MissingEnvError {
 type EnvError = CustomEnvError | ChoiceEnvError | NumberEnvError | MissingEnvError;
 
 export function createEnv<const T extends Config>(info: T, options?: Options): ArgReturnType<T> {
-  const env = options?.env ?? (typeof process !== 'undefined' ? process.env : null);
+  const env = options?.env ?? (typeof process === 'undefined' ? null : process.env);
 
   if (!env) {
     throw new TypeError('No env specified');

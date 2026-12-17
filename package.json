@@ -2,6 +2,7 @@
   "name": "typed-env",
   "version": "2.0.0",
   "description": "Typed environment variable parser",
+  "type": "module",
   "scripts": {
     "build": "tsdown",
     "changelog": "auto-changelog -p --commit-limit false",
@@ -12,13 +13,12 @@
     "test": "node --test",
     "typecheck": "tsc"
   },
-  "main": "dist/index.js",
+  "main": "dist/index.cjs",
   "module": "dist/index.mjs",
-  "types": "dist/index.d.ts",
+  "types": "dist/index.d.cts",
   "exports": {
     "import": "./dist/index.mjs",
-    "require": "./dist/index.js",
-    "types": "./dist/index.d.ts"
+    "require": "./dist/index.cjs"
   },
   "sideEffects": false,
   "files": [
@@ -47,18 +47,17 @@
   },
   "homepage": "https://github.com/itslukej/typed-env#readme",
   "devDependencies": {
-    "@biomejs/biome": "^1.9.4",
-    "@types/node": "^22.15.21",
-    "auto-changelog": "^2.5.0",
-    "tsdown": "^0.12.3",
-    "typescript": "^5.8.3"
+    "@biomejs/biome": "^2.6.11",
+    "@types/node": "^26.6.12",
+    "auto-changelog": "^2.7.0",
+    "tsdown": "^0.23.10",
+    "typescript": "^7.0.2"
   },
   "engines": {
     "node": "^14.18.0 || >=16.0.0"
   },
   "publishConfig": {
-    "access": "public",
     "provenance": true
   },
-  "packageManager": "pnpm@10.11.0"
+  "packageManager": "pnpm@12.29.0"
 }
